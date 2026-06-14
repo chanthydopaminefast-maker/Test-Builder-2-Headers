@@ -2113,7 +2113,14 @@ Use these alongside the localized names/places provided below. Ensure structural
       - You MUST include specifically generated 'Extra' items for the chosen types: ${extraOptions.map(e => e.toUpperCase()).join(', ')}.
       - CRITICAL: You MUST randomly shuffle the Extra items amongst the regular items in EVERY SINGLE exercise part or vocabulary list. Do NOT keep them fixed at the end.
       - ALWAYS prioritize including the Extra items in every exercise, even if the exercise pulls fewer items than the total vocabulary pool.
-      - You MUST visually distinguish these Extra items by applying BOTH BOLD AND ITALIC FORMATTING in EVERY aspect of the exercises. This includes the vocabulary word itself, its definition, and any sentences or exercise questions involving it. You MUST wrap the ENTIRE text of the question/item in <b><i> tags (e.g., <b><i>8. Resilient</i></b>, <b><i>A. To recover quickly...</i></b>, <b><i>1. To go to bed to sleep: ____________</i></b>). Use standard HTML <b><i> tags so the formatting persists when exporting to MS Word.
+      - [ENTIRE ITEM BOLD & ITALIC MANDATE]: If any exercise question, MCQ, Matching row, or Study list item targets, uses, or has an Extra Vocabulary word as an answer (e.g., as one of the choices, or as the term to match), you MUST format the ENTIRE question/item/row in BOTH BOLD AND ITALIC. This means wrapping the WHOLE question stem, options, or matching cells completely in <b><i>...</i></b> tags. Do NOT just bold and italicize individual words or isolated answer choices - put the absolute ENTIRE question stem and ALL options (A, B, C, D) inside <b><i> tags!
+        - FOR MCQ: Wrap BOTH the question stem line AND the options line entirely in <b><i>...</i></b>. Example:
+          <b><i>5. Lucas wants to ________ because he is very tired.<br>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;A. Hit the hay&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;B. Snore&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;C. Nap&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;D. Nightmare</i></b>
+        - FOR MATCHING: Wrap BOTH the term cell and the definition cell of that row in <b><i>...</i></b>. Example:
+          <td><b><i>12. Corner the market</i></b></td><td><b><i>L. Dominate sector.</i></b></td>
+        - FOR FILL-IN-THE-BLANK / SUPPLY THE CORRECT TERM: Wrap the entire question/definition sentence in <b><i>...</i></b>. Example:
+          <b><i>9. A short period of sleep during the day: ____________________</i></b>
+        - Use standard HTML <b><i> tags so the formatting persists when exporting to MS Word.
       - DO NOT append a detached "EXTRA:" text block. They must be seamlessly integrated into the randomized order of the standard format.`
       : '';
 
